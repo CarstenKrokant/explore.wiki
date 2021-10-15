@@ -1,1 +1,1 @@
-Footer
+De footer van de wiki
